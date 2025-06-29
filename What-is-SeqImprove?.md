@@ -1,0 +1,2 @@
+# What is SeqImprove?
+SeqImprove is a web application designed to help synthetic biologists curate and annotate genetic designs in SBOL (Synthetic Biology Open Language) format. It provides automated annotation suggestions and an intuitive interface for adding metadata to genetic designs.
