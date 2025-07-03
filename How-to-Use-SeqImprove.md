@@ -7,13 +7,14 @@
 - **Try Example**: Use the test file to explore features
 
 ## Step 2: Add Sequence Annotations
-- Select feature libraries from the dropdown (Cello, Free Genes, etc.)
-- Click "Load Sequence Annotations" to get automatic suggestions
+- Start by using the default "SeqImprove Local Libraries"
+- Select additional feature libraries from the dropdown
+- Click "Analyze Sequence" to get automatic suggestions
 - Review and enable/disable suggested annotations
 - Annotations show up as colored highlights on your sequence
 
 ## Step 3: Enhance Text Descriptions  
-- Click "Load Text Annotations" for NLP-based suggestions
+- Click "Analyze Test" for NLP-based suggestions
 - Add rich descriptions with automatic ontology linking
 - Highlighted terms link to relevant biological concepts
 
