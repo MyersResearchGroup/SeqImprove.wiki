@@ -3,7 +3,7 @@
 ## Core Endpoints
 - `GET /api/boot` - Initialize server and load feature libraries
 - `POST /api/annotateSequence` - Get sequence annotations using SYNBICT
-- `POST /api/annotateText` - Get text annotations using BioBERT NLP
+- `POST /api/annotateText` - Get text annotations using BERN2 NLP
 - `POST /api/convert/genbanktosbol2` - Convert GenBank to SBOL
 - `POST /api/cleanSBOL` - Clean and normalize SBOL URIs
 - `POST /api/findSimilarParts` - Find similar parts in databases
